@@ -28,6 +28,6 @@ Welcome to the PDS wiki!
    * 용어 2-1
 
 # 문서 링크
-[TEST1]{http://github.com}
+[TEST1](http://github.com)
 [테스트 링크](http://www.naver.com)
 [미생성된 문서](http://github.com/PDS/wiki/위키생성)
